@@ -1,0 +1,2 @@
+# SpinToWin
+Neovim RNG Tester
